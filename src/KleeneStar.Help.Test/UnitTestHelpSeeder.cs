@@ -86,7 +86,7 @@ namespace KleeneStar.Help.Test
 
                 if (page.Role == HelpPageRole.Topic)
                 {
-                    Assert.Equal(page.Label, Assert.Single(own).Name);
+                    Assert.Equal(ObjectTag.Normalize(page.Label), Assert.Single(own).Name);
                 }
                 else
                 {
@@ -96,7 +96,7 @@ namespace KleeneStar.Help.Test
 
             foreach (var label in new[] { HelpSeeder.LabelHelp, HelpSeeder.LabelFaq, HelpSeeder.LabelFirstSteps })
             {
-                Assert.True(tags.Count(x => x.Name == label) >= 3, $"expected several pages labelled {label}");
+                Assert.True(tags.Count(x => x.Name == ObjectTag.Normalize(label)) >= 3, $"expected several pages labelled {label}");
             }
         }
 
