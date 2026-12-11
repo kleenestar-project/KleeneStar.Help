@@ -584,7 +584,7 @@ namespace KleeneStar.Help.WebSeed
                 Guid.Parse("D926F608-02A4-43D5-869F-23212131B967"), 19, HelpPageRole.Topic, FaqId, LabelFaq,
                 "Can I replace this start page?",
                 "start-page",
-                "Yes. Choose start page in the greeting of the start page leads to the insights; an insight shows exactly the records you want to see first.",
+                "Yes. Open Insights in the header; an insight shows exactly the records you want to see first.",
                 [
                     new
                     (
@@ -596,7 +596,7 @@ namespace KleeneStar.Help.WebSeed
                         "Your own overview",
                         new HelpSteps
                         (
-                            "Press **Choose start page** in the greeting, or open **Insights** in the header.",
+                            "Open **Insights** in the header.",
                             "Create an insight and describe its records with a WQL query, for example the open issues of your team.",
                             "Add the tabs you work in: a table, a Kanban board, a calendar or the reports."
                         )
