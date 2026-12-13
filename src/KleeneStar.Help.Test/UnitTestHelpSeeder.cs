@@ -121,6 +121,41 @@ namespace KleeneStar.Help.Test
         }
 
         /// <summary>
+        /// Verifies that different casing of a retained grant does not restore a revoked reader profile.
+        /// </summary>
+        /// <param name="uppercaseScope">Whether to change the scope name or the workspace identifier.</param>
+        [Theory]
+        [InlineData(true)]
+        [InlineData(false)]
+        public async Task SeedPreservesExistingPermissionsRegardlessOfCase(bool uppercaseScope)
+        {
+            // arrange
+            await using var db = await SeedAsync($"SeedGrantCase_{Guid.NewGuid()}");
+            var grants = db.PermissionAssignments.Where(x => x.ScopeId == HelpSeeder.WorkspaceId.ToString()).ToList();
+            var retained = grants.Single(x => x.GroupId == Group.AdministratorsId);
+            db.PermissionAssignments.Remove(grants.Single(x => x.GroupId == Group.AuthenticatedId));
+
+            if (uppercaseScope)
+            {
+                retained.Scope = retained.Scope.ToUpperInvariant();
+            }
+            else
+            {
+                retained.ScopeId = retained.ScopeId.ToUpperInvariant();
+            }
+
+            await db.SaveChangesAsync();
+
+            // act
+            await HelpSeeder.SeedAsync(db);
+
+            // validation
+            var remaining = db.PermissionAssignments.AsEnumerable()
+                .Where(x => string.Equals(x.ScopeId, HelpSeeder.WorkspaceId.ToString(), StringComparison.OrdinalIgnoreCase));
+            Assert.Equal(retained.Id, Assert.Single(remaining).Id);
+        }
+
+        /// <summary>
         /// Verifies that a second run adds nothing.
         /// </summary>
         [Fact]
