@@ -159,6 +159,11 @@ text.key_sd_12_finds_one_record_by_its_key=`Key = "SD-12"` findet einen Datensat
 text.summary_printer_and_not_summary_toner_co_7b217092=`Summary ~ "printer" and not Summary ~ "toner"` verknüpft Bedingungen mit `and`, `or`, `not` und Klammern.
 text.within_help_7_selects_a_page_and_everyth_4d4c2188=`within("HELP-7")` wählt eine Seite und alles, was im Seitenbaum darunter liegt.
 text.order_by_summary_desc_take_10_sorts_and_e3ee5975=`order by Summary desc take 10` sortiert und begrenzt das Ergebnis.
+text.fields_and_references=Felder und Verweise
+text.priority_high_compares_a_field_of_the_cl_993bb680=`Priority = "High"` vergleicht ein Feld der Klasse. Schreiben Sie seinen Namen ohne Leerzeichen: aus `Story Points` wird `StoryPoints`.
+text.estimatedhours_8_and_duedate_2027_01_01_84cfcdd4=`EstimatedHours > 8` und `DueDate < "2027-01-01"` vergleichen Zahlen und Datumswerte als solche; `DueDate is null` findet Datensätze ohne Wert.
+text.workspace_name_it_service_desk_follows_a_bf0a76c7=`Workspace.Name = "IT Service Desk"` folgt einem Verweis mit einem Punkt, ebenso `Class.Name`, `Assignee.Name` und `Parent.Key`.
+text.while_you_type_the_query_field_suggests_8f77c4bc=Während Sie tippen, schlägt das Abfragefeld die Attribute vor, die Felder des Ansichtsformulars, die Pfade hinter einem Verweis und passende Werte. **Tab** übernimmt einen Vorschlag.
 text.keep_a_query=Eine Abfrage aufbewahren
 text.the_advanced_search_remembers_your_recen_e8459773=Die erweiterte Suche merkt sich Ihre letzten Abfragen. Eine Abfrage, die Sie wieder brauchen, bewahren Sie besser als gespeicherte Suche auf, siehe [[HELP-11]].
 text.classify_a_record_with_a_security_level=Einen Datensatz mit einer Sicherheitsstufe einstufen

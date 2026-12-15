@@ -159,6 +159,11 @@ text.key_sd_12_finds_one_record_by_its_key=`Key = "SD-12"` finds one record by i
 text.summary_printer_and_not_summary_toner_co_7b217092=`Summary ~ "printer" and not Summary ~ "toner"` combines conditions with `and`, `or`, `not` and brackets.
 text.within_help_7_selects_a_page_and_everyth_4d4c2188=`within("HELP-7")` selects a page and everything below it in the page tree.
 text.order_by_summary_desc_take_10_sorts_and_e3ee5975=`order by Summary desc take 10` sorts and limits the result.
+text.fields_and_references=Fields and references
+text.priority_high_compares_a_field_of_the_cl_993bb680=`Priority = "High"` compares a field of the class. Write its name without blanks: `Story Points` becomes `StoryPoints`.
+text.estimatedhours_8_and_duedate_2027_01_01_84cfcdd4=`EstimatedHours > 8` and `DueDate < "2027-01-01"` compare numbers and dates as such; `DueDate is null` finds records without a value.
+text.workspace_name_it_service_desk_follows_a_bf0a76c7=`Workspace.Name = "IT Service Desk"` follows a reference with a dot, as do `Class.Name`, `Assignee.Name` and `Parent.Key`.
+text.while_you_type_the_query_field_suggests_8f77c4bc=While you type, the query field suggests the attributes, the fields of the view form, the paths behind a reference and matching values. **Tab** accepts a suggestion.
 text.keep_a_query=Keep a query
 text.the_advanced_search_remembers_your_recen_e8459773=The advanced search remembers your recent queries. A query you need again is better kept as a saved search, see [[HELP-11]].
 text.classify_a_record_with_a_security_level=Classify a record with a security level

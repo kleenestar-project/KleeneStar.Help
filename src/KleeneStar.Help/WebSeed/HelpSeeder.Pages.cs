@@ -465,6 +465,17 @@ namespace KleeneStar.Help.WebSeed
                     ),
                     new
                     (
+                        "Fields and references",
+                        new HelpPoints
+                        (
+                            "`Priority = \"High\"` compares a field of the class. Write its name without blanks: `Story Points` becomes `StoryPoints`.",
+                            "`EstimatedHours > 8` and `DueDate < \"2027-01-01\"` compare numbers and dates as such; `DueDate is null` finds records without a value.",
+                            "`Workspace.Name = \"IT Service Desk\"` follows a reference with a dot, as do `Class.Name`, `Assignee.Name` and `Parent.Key`."
+                        ),
+                        new HelpParagraph("While you type, the query field suggests the attributes, the fields of the view form, the paths behind a reference and matching values. **Tab** accepts a suggestion.")
+                    ),
+                    new
+                    (
                         "Keep a query",
                         new HelpParagraph("The advanced search remembers your recent queries. A query you need again is better kept as a saved search, see [[HELP-11]].")
                     )
