@@ -375,7 +375,7 @@ namespace KleeneStar.Help.WebSeed
                             "Press **Save search** and give it a short, recognizable name.",
                             "Arrange the columns of the result table; they are kept with the saved search."
                         ),
-                        new HelpParagraph("**Save as new search** keeps the original and stores a copy. A starred search is pinned to the top of the sidebar.")
+                        new HelpParagraph("**Save as new search** keeps the original and stores a copy. A favorite search is pinned to the top of the sidebar.")
                     ),
                     new
                     (
