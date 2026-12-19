@@ -24,6 +24,7 @@ namespace KleeneStar.Help
     /// </remarks>
     [Name("kleenestar.help:plugin.name")]
     [Description("kleenestar.help:plugin.description")]
+    [Icon("/assets/img/kleenestar.help.svg")]
     [Application<KleeneStarApplication>()]
     [Dependency("webexpress.webapp")]
     [Dependency("kleenestar.core")]

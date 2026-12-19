@@ -125,9 +125,9 @@ text.save_the_result=Save the result
 text.open_search_in_the_header_and_enter_the_query=Open **Search** in the header and enter the query.
 text.press_save_search_and_give_it_a_short_re_1503eb5f=Press **Save search** and give it a short, recognizable name.
 text.arrange_the_columns_of_the_result_table_03ba6bfd=Arrange the columns of the result table; they are kept with the saved search.
-text.save_as_new_search_keeps_the_original_an_2cf82d9a=**Save as new search** keeps the original and stores a copy. A starred search is pinned to the top of the sidebar.
+text.save_as_new_search_keeps_the_original_an_1b109439=**Save as new search** keeps the original and stores a copy. A favorite search is pinned to the top of the sidebar.
 text.share_a_saved_search=Share a saved search
-text.a_saved_search_nobody_shared_is_private_d7f2c034=A saved search nobody shared is private. Its **Permissions** dialog decides who else may run, change or administer it. Colleagues find it under **Shared with me** in the search menu.
+text.a_saved_search_nobody_shared_is_private_becf3228=A saved search nobody shared is private. Choose **Share** in the **…** menu beside the search, or the **Sharing** tab when you save a new one, and pick people and groups in two fields: **View** lets them run it, **Edit** lets them change it as well. Deleting it and changing whom it is shared with stay with you. Colleagues find it under **Shared with me** in the search menu.
 text.comments_and_attachments=Comments and attachments
 text.every_issue_carries_a_comment_thread_and_f39ed139=Every issue carries a comment thread and a list of attachments. Both are part of the record and visible to everybody who can see it.
 text.the_conversation_is_docked_at_the_foot_o_f62dc478=The conversation is docked at the foot of every page: the thread above, the composer below. Write, reply, react, or pin the comment that matters most. The badge counts the comments and replies.
@@ -159,6 +159,11 @@ text.key_sd_12_finds_one_record_by_its_key=`Key = "SD-12"` finds one record by i
 text.summary_printer_and_not_summary_toner_co_7b217092=`Summary ~ "printer" and not Summary ~ "toner"` combines conditions with `and`, `or`, `not` and brackets.
 text.within_help_7_selects_a_page_and_everyth_4d4c2188=`within("HELP-7")` selects a page and everything below it in the page tree.
 text.order_by_summary_desc_take_10_sorts_and_e3ee5975=`order by Summary desc take 10` sorts and limits the result.
+text.fields_and_references=Fields and references
+text.priority_high_compares_a_field_of_the_cl_993bb680=`Priority = "High"` compares a field of the class. Write its name without blanks: `Story Points` becomes `StoryPoints`.
+text.estimatedhours_8_and_duedate_2027_01_01_84cfcdd4=`EstimatedHours > 8` and `DueDate < "2027-01-01"` compare numbers and dates as such; `DueDate is null` finds records without a value.
+text.workspace_name_it_service_desk_follows_a_bf0a76c7=`Workspace.Name = "IT Service Desk"` follows a reference with a dot, as do `Class.Name`, `Assignee.Name` and `Parent.Key`.
+text.while_you_type_the_query_field_suggests_8f77c4bc=While you type, the query field suggests the attributes, the fields of the view form, the paths behind a reference and matching values. **Tab** accepts a suggestion.
 text.keep_a_query=Keep a query
 text.the_advanced_search_remembers_your_recen_e8459773=The advanced search remembers your recent queries. A query you need again is better kept as a saved search, see [[HELP-11]].
 text.classify_a_record_with_a_security_level=Classify a record with a security level
@@ -198,11 +203,11 @@ text.automation_rules_of_the_workspace_can_re_3f2613c2=Automation rules of the w
 text.in_the_reports=In the reports
 text.the_service_level_compliance_report_of_a_88abc627=The service level compliance report of an insight shows how many issues met their targets.
 text.can_i_replace_this_start_page=Can I replace this start page?
-text.yes_choose_start_page_in_the_greeting_of_82d70078=Yes. Choose start page in the greeting of the start page leads to the insights; an insight shows exactly the records you want to see first.
+text.yes_open_insights_in_the_header_an_insig_da91756a=Yes. Open Insights in the header; an insight shows exactly the records you want to see first.
 text.what_the_start_page_offers=What the start page offers
 text.the_start_page_shows_your_key_figures_yo_d514e263=The start page shows your key figures, your open work, the news, the pinned pages, the help and the latest activity. Its figures and lists are your own, and it shows only what you may read.
 text.your_own_overview=Your own overview
-text.press_choose_start_page_in_the_greeting_1b428810=Press **Choose start page** in the greeting, or open **Insights** in the header.
+text.open_insights_in_the_header=Open **Insights** in the header.
 text.create_an_insight_and_describe_its_recor_cfc786c8=Create an insight and describe its records with a WQL query, for example the open issues of your team.
 text.add_the_tabs_you_work_in_a_table_a_kanba_ac2b034f=Add the tabs you work in: a table, a Kanban board, a calendar or the reports.
 text.how_do_i_find_an_old_issue=How do I find an old issue?

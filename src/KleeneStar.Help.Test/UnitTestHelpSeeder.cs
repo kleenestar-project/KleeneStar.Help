@@ -86,7 +86,7 @@ namespace KleeneStar.Help.Test
 
                 if (page.Role == HelpPageRole.Topic)
                 {
-                    Assert.Equal(page.Label, Assert.Single(own).Name);
+                    Assert.Equal(ObjectTag.Normalize(page.Label), Assert.Single(own).Name);
                 }
                 else
                 {
@@ -96,7 +96,7 @@ namespace KleeneStar.Help.Test
 
             foreach (var label in new[] { HelpSeeder.LabelHelp, HelpSeeder.LabelFaq, HelpSeeder.LabelFirstSteps })
             {
-                Assert.True(tags.Count(x => x.Name == label) >= 3, $"expected several pages labelled {label}");
+                Assert.True(tags.Count(x => x.Name == ObjectTag.Normalize(label)) >= 3, $"expected several pages labelled {label}");
             }
         }
 
@@ -118,6 +118,41 @@ namespace KleeneStar.Help.Test
             Assert.Equal(2, grants.Count);
             Assert.Contains(grants, x => x.GroupId == Group.AdministratorsId && x.Policy == WorkspacePermissionDefaults.AdminPolicy);
             Assert.Contains(grants, x => x.GroupId == Group.AuthenticatedId && x.Policy == HelpSeeder.ReaderPolicy);
+        }
+
+        /// <summary>
+        /// Verifies that different casing of a retained grant does not restore a revoked reader profile.
+        /// </summary>
+        /// <param name="uppercaseScope">Whether to change the scope name or the workspace identifier.</param>
+        [Theory]
+        [InlineData(true)]
+        [InlineData(false)]
+        public async Task SeedPreservesExistingPermissionsRegardlessOfCase(bool uppercaseScope)
+        {
+            // arrange
+            await using var db = await SeedAsync($"SeedGrantCase_{Guid.NewGuid()}");
+            var grants = db.PermissionAssignments.Where(x => x.ScopeId == HelpSeeder.WorkspaceId.ToString()).ToList();
+            var retained = grants.Single(x => x.GroupId == Group.AdministratorsId);
+            db.PermissionAssignments.Remove(grants.Single(x => x.GroupId == Group.AuthenticatedId));
+
+            if (uppercaseScope)
+            {
+                retained.Scope = retained.Scope.ToUpperInvariant();
+            }
+            else
+            {
+                retained.ScopeId = retained.ScopeId.ToUpperInvariant();
+            }
+
+            await db.SaveChangesAsync(TestContext.Current.CancellationToken);
+
+            // act
+            await HelpSeeder.SeedAsync(db);
+
+            // validation
+            var remaining = db.PermissionAssignments.AsEnumerable()
+                .Where(x => string.Equals(x.ScopeId, HelpSeeder.WorkspaceId.ToString(), StringComparison.OrdinalIgnoreCase));
+            Assert.Equal(retained.Id, Assert.Single(remaining).Id);
         }
 
         /// <summary>

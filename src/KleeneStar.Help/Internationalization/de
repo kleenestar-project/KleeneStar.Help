@@ -125,9 +125,9 @@ text.save_the_result=Das Ergebnis speichern
 text.open_search_in_the_header_and_enter_the_query=Öffnen Sie **Suche** in der Kopfzeile und geben Sie die Abfrage ein.
 text.press_save_search_and_give_it_a_short_re_1503eb5f=Drücken Sie **Suche speichern** und geben Sie ihr einen kurzen, wiedererkennbaren Namen.
 text.arrange_the_columns_of_the_result_table_03ba6bfd=Ordnen Sie die Spalten der Ergebnistabelle an; sie werden mit der gespeicherten Suche aufbewahrt.
-text.save_as_new_search_keeps_the_original_an_2cf82d9a=**Als neue Suche speichern** behält das Original und legt eine Kopie an. Eine mit Stern markierte Suche steht oben in der Seitenleiste.
+text.save_as_new_search_keeps_the_original_an_1b109439=**Als neue Suche speichern** behält das Original und legt eine Kopie an. Eine als Favorit markierte Suche steht oben in der Seitenleiste.
 text.share_a_saved_search=Eine gespeicherte Suche teilen
-text.a_saved_search_nobody_shared_is_private_d7f2c034=Eine gespeicherte Suche, die niemand geteilt hat, ist privat. Ihr Dialog **Berechtigungen** legt fest, wer sie außerdem ausführen, ändern oder verwalten darf. Kolleginnen und Kollegen finden sie unter **Mit mir geteilt** im Suchmenü.
+text.a_saved_search_nobody_shared_is_private_becf3228=Eine gespeicherte Suche, die niemand geteilt hat, ist privat. Wählen Sie **Teilen** im Menü **…** neben der Suche oder beim Speichern einer neuen Suche den Reiter **Teilen** und wählen Sie Personen und Gruppen in zwei Feldern: **Ansehen** erlaubt das Ausführen, **Bearbeiten** zusätzlich das Ändern. Löschen und das Ändern, mit wem sie geteilt ist, bleiben bei Ihnen. Kolleginnen und Kollegen finden sie unter **Mit mir geteilt** im Suchmenü.
 text.comments_and_attachments=Kommentare und Anhänge
 text.every_issue_carries_a_comment_thread_and_f39ed139=Jeder Vorgang trägt einen Kommentarverlauf und eine Liste von Anhängen. Beides gehört zum Datensatz und ist für alle sichtbar, die ihn sehen dürfen.
 text.the_conversation_is_docked_at_the_foot_o_f62dc478=Die Unterhaltung ist am Fuß jeder Seite angedockt: oben der Verlauf, unten das Eingabefeld. Schreiben, antworten, reagieren oder heften Sie den wichtigsten Kommentar an. Das Abzeichen zählt Kommentare und Antworten.
@@ -159,6 +159,11 @@ text.key_sd_12_finds_one_record_by_its_key=`Key = "SD-12"` findet einen Datensat
 text.summary_printer_and_not_summary_toner_co_7b217092=`Summary ~ "printer" and not Summary ~ "toner"` verknüpft Bedingungen mit `and`, `or`, `not` und Klammern.
 text.within_help_7_selects_a_page_and_everyth_4d4c2188=`within("HELP-7")` wählt eine Seite und alles, was im Seitenbaum darunter liegt.
 text.order_by_summary_desc_take_10_sorts_and_e3ee5975=`order by Summary desc take 10` sortiert und begrenzt das Ergebnis.
+text.fields_and_references=Felder und Verweise
+text.priority_high_compares_a_field_of_the_cl_993bb680=`Priority = "High"` vergleicht ein Feld der Klasse. Schreiben Sie seinen Namen ohne Leerzeichen: aus `Story Points` wird `StoryPoints`.
+text.estimatedhours_8_and_duedate_2027_01_01_84cfcdd4=`EstimatedHours > 8` und `DueDate < "2027-01-01"` vergleichen Zahlen und Datumswerte als solche; `DueDate is null` findet Datensätze ohne Wert.
+text.workspace_name_it_service_desk_follows_a_bf0a76c7=`Workspace.Name = "IT Service Desk"` folgt einem Verweis mit einem Punkt, ebenso `Class.Name`, `Assignee.Name` und `Parent.Key`.
+text.while_you_type_the_query_field_suggests_8f77c4bc=Während Sie tippen, schlägt das Abfragefeld die Attribute vor, die Felder des Ansichtsformulars, die Pfade hinter einem Verweis und passende Werte. **Tab** übernimmt einen Vorschlag.
 text.keep_a_query=Eine Abfrage aufbewahren
 text.the_advanced_search_remembers_your_recen_e8459773=Die erweiterte Suche merkt sich Ihre letzten Abfragen. Eine Abfrage, die Sie wieder brauchen, bewahren Sie besser als gespeicherte Suche auf, siehe [[HELP-11]].
 text.classify_a_record_with_a_security_level=Einen Datensatz mit einer Sicherheitsstufe einstufen
@@ -198,11 +203,11 @@ text.automation_rules_of_the_workspace_can_re_3f2613c2=Automatisierungsregeln de
 text.in_the_reports=In den Berichten
 text.the_service_level_compliance_report_of_a_88abc627=Der Bericht zur Service-Level-Einhaltung eines Insights zeigt, wie viele Vorgänge ihre Ziele erreicht haben.
 text.can_i_replace_this_start_page=Kann ich diese Startseite ersetzen?
-text.yes_choose_start_page_in_the_greeting_of_82d70078=Ja. Startseite wählen in der Begrüßung der Startseite führt zu den Insights; ein Insight zeigt genau die Datensätze, die Sie zuerst sehen möchten.
+text.yes_open_insights_in_the_header_an_insig_da91756a=Ja. Öffnen Sie Insights in der Kopfzeile; ein Insight zeigt genau die Datensätze, die Sie zuerst sehen möchten.
 text.what_the_start_page_offers=Was die Startseite bietet
 text.the_start_page_shows_your_key_figures_yo_d514e263=Die Startseite zeigt Ihre Kennzahlen, Ihre offene Arbeit, die Neuigkeiten, die angehefteten Seiten, die Hilfe und die letzten Aktivitäten. Ihre Zahlen und Listen sind Ihre eigenen, und sie zeigt nur, was Sie lesen dürfen.
 text.your_own_overview=Ihre eigene Übersicht
-text.press_choose_start_page_in_the_greeting_1b428810=Drücken Sie **Startseite wählen** in der Begrüßung, oder öffnen Sie **Insights** in der Kopfzeile.
+text.open_insights_in_the_header=Öffnen Sie **Insights** in der Kopfzeile.
 text.create_an_insight_and_describe_its_recor_cfc786c8=Legen Sie ein Insight an und beschreiben Sie seine Datensätze mit einer WQL-Abfrage, zum Beispiel die offenen Vorgänge Ihres Teams.
 text.add_the_tabs_you_work_in_a_table_a_kanba_ac2b034f=Fügen Sie die Reiter hinzu, in denen Sie arbeiten: eine Tabelle, ein Kanban-Board, einen Kalender oder die Berichte.
 text.how_do_i_find_an_old_issue=Wie finde ich einen alten Vorgang?

@@ -245,7 +245,9 @@ namespace KleeneStar.Help.WebSeed
         {
             var scopeId = WorkspaceId.ToString();
 
-            if (db.PermissionAssignments.Any(x => x.Scope == WorkspacePermissionDefaults.Scope && x.ScopeId == scopeId))
+            if (db.PermissionAssignments.Any(x =>
+                string.Equals(x.Scope, WorkspacePermissionDefaults.Scope, StringComparison.OrdinalIgnoreCase)
+                && string.Equals(x.ScopeId, scopeId, StringComparison.OrdinalIgnoreCase)))
             {
                 return;
             }

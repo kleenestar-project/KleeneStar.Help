@@ -375,12 +375,12 @@ namespace KleeneStar.Help.WebSeed
                             "Press **Save search** and give it a short, recognizable name.",
                             "Arrange the columns of the result table; they are kept with the saved search."
                         ),
-                        new HelpParagraph("**Save as new search** keeps the original and stores a copy. A starred search is pinned to the top of the sidebar.")
+                        new HelpParagraph("**Save as new search** keeps the original and stores a copy. A favorite search is pinned to the top of the sidebar.")
                     ),
                     new
                     (
                         "Share a saved search",
-                        new HelpParagraph("A saved search nobody shared is private. Its **Permissions** dialog decides who else may run, change or administer it. Colleagues find it under **Shared with me** in the search menu.")
+                        new HelpParagraph("A saved search nobody shared is private. Choose **Share** in the **…** menu beside the search, or the **Sharing** tab when you save a new one, and pick people and groups in two fields: **View** lets them run it, **Edit** lets them change it as well. Deleting it and changing whom it is shared with stay with you. Colleagues find it under **Shared with me** in the search menu.")
                     )
                 ]
             ),
@@ -462,6 +462,17 @@ namespace KleeneStar.Help.WebSeed
                             "`within(\"HELP-7\")` selects a page and everything below it in the page tree.",
                             "`order by Summary desc take 10` sorts and limits the result."
                         )
+                    ),
+                    new
+                    (
+                        "Fields and references",
+                        new HelpPoints
+                        (
+                            "`Priority = \"High\"` compares a field of the class. Write its name without blanks: `Story Points` becomes `StoryPoints`.",
+                            "`EstimatedHours > 8` and `DueDate < \"2027-01-01\"` compare numbers and dates as such; `DueDate is null` finds records without a value.",
+                            "`Workspace.Name = \"IT Service Desk\"` follows a reference with a dot, as do `Class.Name`, `Assignee.Name` and `Parent.Key`."
+                        ),
+                        new HelpParagraph("While you type, the query field suggests the attributes, the fields of the view form, the paths behind a reference and matching values. **Tab** accepts a suggestion.")
                     ),
                     new
                     (
@@ -584,7 +595,7 @@ namespace KleeneStar.Help.WebSeed
                 Guid.Parse("D926F608-02A4-43D5-869F-23212131B967"), 19, HelpPageRole.Topic, FaqId, LabelFaq,
                 "Can I replace this start page?",
                 "start-page",
-                "Yes. Choose start page in the greeting of the start page leads to the insights; an insight shows exactly the records you want to see first.",
+                "Yes. Open Insights in the header; an insight shows exactly the records you want to see first.",
                 [
                     new
                     (
@@ -596,7 +607,7 @@ namespace KleeneStar.Help.WebSeed
                         "Your own overview",
                         new HelpSteps
                         (
-                            "Press **Choose start page** in the greeting, or open **Insights** in the header.",
+                            "Open **Insights** in the header.",
                             "Create an insight and describe its records with a WQL query, for example the open issues of your team.",
                             "Add the tabs you work in: a table, a Kanban board, a calendar or the reports."
                         )
