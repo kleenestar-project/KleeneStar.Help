@@ -380,7 +380,7 @@ namespace KleeneStar.Help.WebSeed
                     new
                     (
                         "Share a saved search",
-                        new HelpParagraph("A saved search nobody shared is private. Its **Permissions** dialog decides who else may run, change or administer it. Colleagues find it under **Shared with me** in the search menu.")
+                        new HelpParagraph("A saved search nobody shared is private. Choose **Share** in the **…** menu beside the search, or the **Sharing** tab when you save a new one, and pick people and groups in two fields: **View** lets them run it, **Edit** lets them change it as well. Deleting it and changing whom it is shared with stay with you. Colleagues find it under **Shared with me** in the search menu.")
                     )
                 ]
             ),
