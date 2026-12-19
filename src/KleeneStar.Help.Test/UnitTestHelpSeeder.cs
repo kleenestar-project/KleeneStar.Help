@@ -144,7 +144,7 @@ namespace KleeneStar.Help.Test
                 retained.ScopeId = retained.ScopeId.ToUpperInvariant();
             }
 
-            await db.SaveChangesAsync();
+            await db.SaveChangesAsync(TestContext.Current.CancellationToken);
 
             // act
             await HelpSeeder.SeedAsync(db);
