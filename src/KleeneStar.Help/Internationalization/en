@@ -158,6 +158,8 @@ text.summary_login_finds_records_whose_summar_7f569a2a=`Summary ~ "login"` finds
 text.key_sd_12_finds_one_record_by_its_key=`Key = "SD-12"` finds one record by its key.
 text.summary_printer_and_not_summary_toner_co_7b217092=`Summary ~ "printer" and not Summary ~ "toner"` combines conditions with `and`, `or`, `not` and brackets.
 text.within_help_7_selects_a_page_and_everyth_4d4c2188=`within("HELP-7")` selects a page and everything below it in the page tree.
+text.assignee_currentuser_finds_the_records_a_56466e57=`Assignee = currentUser()` finds the records assigned to you; `currentUser()` is your display name, so it also compares with a person field such as `Owner`.
+text.team_in_currentgroups_finds_the_records_53514138=`Team in currentGroups()` finds the records whose field names one of your groups; `currentGroups()` stands only after `in` or `not in`.
 text.order_by_summary_desc_take_10_sorts_and_e3ee5975=`order by Summary desc take 10` sorts and limits the result.
 text.fields_and_references=Fields and references
 text.priority_high_compares_a_field_of_the_cl_993bb680=`Priority = "High"` compares a field of the class. Write its name without blanks: `Story Points` becomes `StoryPoints`.

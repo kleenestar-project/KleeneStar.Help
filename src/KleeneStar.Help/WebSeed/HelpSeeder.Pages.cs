@@ -460,6 +460,8 @@ namespace KleeneStar.Help.WebSeed
                             "`Key = \"SD-12\"` finds one record by its key.",
                             "`Summary ~ \"printer\" and not Summary ~ \"toner\"` combines conditions with `and`, `or`, `not` and brackets.",
                             "`within(\"HELP-7\")` selects a page and everything below it in the page tree.",
+                            "`Assignee = currentUser()` finds the records assigned to you; `currentUser()` is your display name, so it also compares with a person field such as `Owner`.",
+                            "`Team in currentGroups()` finds the records whose field names one of your groups; `currentGroups()` stands only after `in` or `not in`.",
                             "`order by Summary desc take 10` sorts and limits the result."
                         )
                     ),
