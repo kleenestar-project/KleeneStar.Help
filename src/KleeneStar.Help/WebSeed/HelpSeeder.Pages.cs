@@ -462,6 +462,8 @@ namespace KleeneStar.Help.WebSeed
                             "`within(\"HELP-7\")` selects a page and everything below it in the page tree.",
                             "`Assignee = currentUser()` finds the records assigned to you; `currentUser()` is your display name, so it also compares with a person field such as `Owner`.",
                             "`Team in currentGroups()` finds the records whose field names one of your groups; `currentGroups()` stands only after `in` or `not in`.",
+                            "`approvalPending()` finds the records with a pending approval, `approvalAwaitingMe()` those awaiting your decision and `approvalOverdue()` those past their deadline; `approvalApproved()`, `approvalRejected()` and `approvalCancelled()` ask how the latest approval ended.",
+                            "`approvalPending(\"CAB\")` asks about the approvals under one policy only.",
                             "`order by Summary desc take 10` sorts and limits the result."
                         )
                     ),

@@ -158,6 +158,8 @@ text.summary_login_finds_records_whose_summar_7f569a2a=`Summary ~ "login"` finde
 text.key_sd_12_finds_one_record_by_its_key=`Key = "SD-12"` findet einen Datensatz über seinen Schlüssel.
 text.summary_printer_and_not_summary_toner_co_7b217092=`Summary ~ "printer" and not Summary ~ "toner"` verknüpft Bedingungen mit `and`, `or`, `not` und Klammern.
 text.within_help_7_selects_a_page_and_everyth_4d4c2188=`within("HELP-7")` wählt eine Seite und alles, was im Seitenbaum darunter liegt.
+text.approvalpending_finds_the_records_with_a_b13a4724=`approvalPending()` findet die Datensätze mit ausstehender Genehmigung, `approvalAwaitingMe()` die, die auf Ihre Entscheidung warten, und `approvalOverdue()` die mit überschrittener Frist; `approvalApproved()`, `approvalRejected()` und `approvalCancelled()` fragen, wie die letzte Genehmigung ausging.
+text.approvalpending_cab_asks_about_the_appro_2278a0ec=`approvalPending("CAB")` fragt nur nach den Genehmigungen einer Richtlinie.
 text.assignee_currentuser_finds_the_records_a_56466e57=`Assignee = currentUser()` findet die Datensätze, die Ihnen zugewiesen sind; `currentUser()` ist Ihr Anzeigename und vergleicht sich daher auch mit einem Personenfeld wie `Owner`.
 text.team_in_currentgroups_finds_the_records_53514138=`Team in currentGroups()` findet die Datensätze, deren Feld eine Ihrer Gruppen nennt; `currentGroups()` steht nur nach `in` oder `not in`.
 text.order_by_summary_desc_take_10_sorts_and_e3ee5975=`order by Summary desc take 10` sortiert und begrenzt das Ergebnis.
