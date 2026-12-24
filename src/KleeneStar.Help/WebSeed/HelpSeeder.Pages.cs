@@ -468,6 +468,9 @@ namespace KleeneStar.Help.WebSeed
                             "`hasLink()` finds the records with a link, `not hasLink()` those without one.",
                             "`linkedWith(Class.Name = \"Server\")` finds the records linked with any record the condition in the brackets holds for.",
                             "`linkedChain(\"CHG-7\", \"blocks\", \"incoming\")` follows the links from record to record and finds everything CHG-7 blocks directly or indirectly.",
+                            "`Assignee was \"Max Power\"` finds the records that are or once were assigned to a person; `was not` finds those that never were, `was in (\"High\", \"Critical\")` asks for one of several values.",
+                            "`State changed` finds the records whose state was changed after they were created.",
+                            "`after \"2026-01-01\"`, `before \"2026-01-01\"`, `during (\"2026-01-01\", \"2026-03-31\")` and `by currentUser()` stand behind `was` and `changed` and narrow them to a time or to the person who made the change.",
                             "`order by Summary desc take 10` sorts and limits the result."
                         )
                     ),

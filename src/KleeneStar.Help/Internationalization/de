@@ -164,6 +164,9 @@ text.linkedto_chg_7_finds_the_records_linked_e7b38b81=`linkedTo("CHG-7")` findet
 text.haslink_finds_the_records_with_a_link_no_56cbebb9=`hasLink()` findet die Datensätze mit einer Verknüpfung, `not hasLink()` die ohne.
 text.linkedwith_class_name_server_finds_the_r_0d0488bf=`linkedWith(Class.Name = "Server")` findet die Datensätze, die mit einem Datensatz verknüpft sind, auf den die Bedingung in den Klammern zutrifft.
 text.linkedchain_chg_7_blocks_incoming_follow_5a29a9dd=`linkedChain("CHG-7", "blocks", "incoming")` folgt den Verknüpfungen von Datensatz zu Datensatz und findet alles, was CHG-7 direkt oder indirekt blockiert.
+text.assignee_was_max_power_finds_the_records_0b58a512=`Assignee was "Max Power"` findet die Datensätze, die einer Person zugewiesen sind oder es einmal waren; `was not` findet die, die es nie waren, `was in ("High", "Critical")` fragt nach einem von mehreren Werten.
+text.state_changed_finds_the_records_whose_st_c23beb5e=`State changed` findet die Datensätze, deren Zustand nach dem Anlegen geändert wurde.
+text.after_2026_01_01_before_2026_01_01_durin_f3aae559=`after "2026-01-01"`, `before "2026-01-01"`, `during ("2026-01-01", "2026-03-31")` und `by currentUser()` stehen hinter `was` und `changed` und grenzen auf einen Zeitraum oder die Person ein, die die Änderung vorgenommen hat.
 text.assignee_currentuser_finds_the_records_a_56466e57=`Assignee = currentUser()` findet die Datensätze, die Ihnen zugewiesen sind; `currentUser()` ist Ihr Anzeigename und vergleicht sich daher auch mit einem Personenfeld wie `Owner`.
 text.team_in_currentgroups_finds_the_records_53514138=`Team in currentGroups()` findet die Datensätze, deren Feld eine Ihrer Gruppen nennt; `currentGroups()` steht nur nach `in` oder `not in`.
 text.order_by_summary_desc_take_10_sorts_and_e3ee5975=`order by Summary desc take 10` sortiert und begrenzt das Ergebnis.
