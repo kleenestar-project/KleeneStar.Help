@@ -464,6 +464,10 @@ namespace KleeneStar.Help.WebSeed
                             "`Team in currentGroups()` finds the records whose field names one of your groups; `currentGroups()` stands only after `in` or `not in`.",
                             "`approvalPending()` finds the records with a pending approval, `approvalAwaitingMe()` those awaiting your decision and `approvalOverdue()` those past their deadline; `approvalApproved()`, `approvalRejected()` and `approvalCancelled()` ask how the latest approval ended.",
                             "`approvalPending(\"CAB\")` asks about the approvals under one policy only.",
+                            "`linkedTo(\"CHG-7\")` finds the records linked with a record; a link type and a direction narrow it: `linkedTo(\"CHG-7\", \"blocks\", \"incoming\")` finds what CHG-7 blocks, `outgoing` what blocks it.",
+                            "`hasLink()` finds the records with a link, `not hasLink()` those without one.",
+                            "`linkedWith(Class.Name = \"Server\")` finds the records linked with any record the condition in the brackets holds for.",
+                            "`linkedChain(\"CHG-7\", \"blocks\", \"incoming\")` follows the links from record to record and finds everything CHG-7 blocks directly or indirectly.",
                             "`order by Summary desc take 10` sorts and limits the result."
                         )
                     ),
