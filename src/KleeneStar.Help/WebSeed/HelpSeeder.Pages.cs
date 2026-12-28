@@ -648,6 +648,36 @@ namespace KleeneStar.Help.WebSeed
                         new HelpParagraph("An issue moved to another workspace gets a new key, and its old key keeps working: opening it leads to the issue under its new key.")
                     )
                 ]
+            ),
+            new
+            (
+                Guid.Parse("5C0E7D1B-93A4-4F68-8E21-6B7D2C9F0A35"), 21, HelpPageRole.Topic, GuidesId, LabelHelp,
+                "Connect an AI client",
+                "ai-client",
+                "Create an access token in your profile, give it to your AI client together with the address of this installation, and ask your questions there.",
+                [
+                    new
+                    (
+                        "What it is for",
+                        new HelpParagraph("An AI client that speaks the Model Context Protocol (MCP) can search, read and summarize your records and, where your installation allows it, create and change them. It acts in your name and sees exactly what you see.")
+                    ),
+                    new
+                    (
+                        "Connect the client",
+                        new HelpSteps
+                        (
+                            "Open your **profile** and create an access token under **Access tokens**. Choose only the scopes the client needs.",
+                            "Copy the token at once; it is shown a single time.",
+                            "Enter the address `/kleenestar/kleenestar.mcp/api/1/mcp` of this installation in the client and hand over the token as the header `Authorization: Bearer`."
+                        )
+                    ),
+                    new
+                    (
+                        "What the client can never do",
+                        new HelpParagraph("Workspaces, classes, forms, workflows, automations, accounts and permissions can be read as far as you may see them, but not changed. Deleting, changing many records at once and deciding an approval take two steps: the client first receives a preview, and only a second call carries it out."),
+                        new HelpNotice("warning", "Your responsibility", "What the client changes counts as your change and is marked as made via MCP in the history. Read a preview before you agree, and revoke a token you no longer use.")
+                    )
+                ]
             )
         ];
     }
