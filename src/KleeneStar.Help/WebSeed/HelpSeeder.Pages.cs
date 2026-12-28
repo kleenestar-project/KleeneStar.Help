@@ -380,7 +380,7 @@ namespace KleeneStar.Help.WebSeed
                     new
                     (
                         "Share a saved search",
-                        new HelpParagraph("A saved search nobody shared is private. Choose **Share** in the **…** menu beside the search, or the **Sharing** tab when you save a new one, and pick people and groups in two fields: **View** lets them run it, **Edit** lets them change it as well. Deleting it and changing whom it is shared with stay with you. Colleagues find it under **Shared with me** in the search menu.")
+                        new HelpParagraph("A saved search nobody shared is private. Choose **Share** in the **…** menu beside the search, or the **Sharing** tab when you save a new one, and pick people, groups and organizations in two fields: **View** lets them run it, **Edit** lets them change it as well. Deleting it and changing whom it is shared with stay with you. Colleagues find it under **Shared with me** in the search menu.")
                     )
                 ]
             ),
@@ -430,6 +430,11 @@ namespace KleeneStar.Help.WebSeed
                             "Write; the save indicator tells you when the draft is stored.",
                             "Press **Publish**. The text becomes the new version and is recorded in the history."
                         )
+                    ),
+                    new
+                    (
+                        "Share a document",
+                        new HelpParagraph("Choose **Share** in the **…** menu of a document, a blog entry or an issue and pick people, groups and organizations. They find it among their notifications, together with the comment you may add. **Notify by e-mail** also sends them the title, the comment and the link, and further addresses can be added. Sharing opens nothing: whoever may not read the page is asked to sign in or refused.")
                     ),
                     new
                     (
