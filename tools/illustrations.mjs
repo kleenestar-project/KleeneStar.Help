@@ -463,6 +463,14 @@ scenes["find-old"] = () => backdrop(1)
     + person(102, 268, { shirt: C.orange, right: [154, 150], left: "down", hair: C.hair1, skin: C.skin2 })
     + plant(410, 268);
 
+// a phone showing the code of the moment, next to the sign-in it completes
+scenes["second-factor"] = () => backdrop(0)
+    + card(96, 92, 170, 124, C.teal) + bar(116, 118, 70, C.slate, 8) + rect(116, 138, 130, 18, C.grey, 5) + rect(116, 164, 130, 18, C.grey, 5)
+    + [0, 1, 2, 3, 4, 5].map((i) => circle(128 + i * 12, 173, 3, C.slate)).join("")
+    + rect(296, 62, 96, 176, C.navy, 14) + rect(304, 78, 80, 140, C.white, 6) + circle(344, 110, 16, C.orange) + check(344, 110, 7)
+    + text(344, 156, "482 913", 17, C.navy) + bar(320, 176, 48, C.orange, 6) + bar(320, 190, 34, C.grey, 6)
+    + arrow("M290,150 L272,150", 268, 150, 180) + shield(104, 206, 40) + lock(104, 208, 20);
+
 // ---------------------------------------------------------------- icons (square, core icon style)
 function icon(fill, inner) {
     return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" width="150" height="150">${rect(0, 0, 150, 150, fill)}${inner}</svg>`;

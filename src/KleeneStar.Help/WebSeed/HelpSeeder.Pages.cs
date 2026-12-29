@@ -683,6 +683,43 @@ namespace KleeneStar.Help.WebSeed
                         new HelpNotice("warning", "Your responsibility", "What the client changes counts as your change and is marked as made via MCP in the history. Read a preview before you agree, and revoke a token you no longer use.")
                     )
                 ]
+            ),
+            new
+            (
+                Guid.Parse("5C0E7D1B-93A4-4F68-8E21-6B7D2C9F0A36"), 22, HelpPageRole.Topic, GuidesId, LabelHelp,
+                "Protect your sign-in with a second factor",
+                "second-factor",
+                "With a second factor your password alone signs nobody in: a code from an app on your phone is asked for as well.",
+                [
+                    new
+                    (
+                        "Set it up",
+                        new HelpSteps
+                        (
+                            "Install an authenticator app on your phone, unless it has one already. Any app that shows six-digit codes will do.",
+                            "Open your **profile**, choose **Security** and select **Set up**. Confirm with your password.",
+                            "Scan the code with the app and enter the six digits it shows.",
+                            "Save the ten recovery codes. They are shown a single time."
+                        ),
+                        new HelpNotice("info", "Accounts from another source", "If you sign in through a directory or an identity provider, the second factor is managed there and not in your profile.")
+                    ),
+                    new
+                    (
+                        "What changes",
+                        new HelpParagraph("After your password you enter the current code of the app. Each code works once and changes every 30 seconds. A new access token and changes to your second factor ask for a code as well.")
+                    ),
+                    new
+                    (
+                        "When your phone is lost",
+                        new HelpParagraph("Enter one of your recovery codes instead of the code; each works once. Then open **Security** in your profile and select **Change device**. Without phone and recovery codes ask an administrator, who can reset your second factor."),
+                        new HelpNotice("warning", "Keep the recovery codes apart", "Whoever has your password and a recovery code can sign in as you. Do not keep both in the same place, and create new codes when you have used most of them.")
+                    ),
+                    new
+                    (
+                        "When a code is refused",
+                        new HelpParagraph("Wait for the next code and check that your phone sets its clock automatically. After five wrong codes the check pauses for 15 minutes, and longer with every further round.")
+                    )
+                ]
             )
         ];
     }
