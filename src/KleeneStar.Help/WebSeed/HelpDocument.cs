@@ -236,12 +236,7 @@ namespace KleeneStar.Help.WebSeed
             HelpChildren => Addon("ks-children", new JsonObject()),
             HelpPageList => Addon("ks-list", new JsonObject
             {
-                ["workspace"] = HelpSeeder.WorkspaceKey,
-                ["class"] = HelpSeeder.ClassName,
-                ["kind"] = "document",
-                ["state"] = "all",
-                ["mine"] = "any",
-                ["wql"] = "",
+                ["wql"] = $"Workspace.Key = \"{HelpSeeder.WorkspaceKey}\" and Class.Name = \"{HelpSeeder.ClassName}\" and Kind = \"document\"",
                 ["max"] = "50"
             }),
             _ => throw new ArgumentOutOfRangeException(nameof(block), block, "Unknown help block.")

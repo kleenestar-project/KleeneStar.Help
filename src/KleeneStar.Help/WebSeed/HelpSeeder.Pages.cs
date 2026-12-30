@@ -440,7 +440,7 @@ namespace KleeneStar.Help.WebSeed
                     (
                         "Build richer pages",
                         new HelpParagraph("Type `{{` or use the puzzle button to insert an add-on: a reference to an object, a live list or key figure, the child pages, a table of contents, the latest news or a notice box. An add-on shows current data every time the page is opened."),
-                        new HelpParagraph("Further add-ons include the content of another page, show coming appointments, a schedule, the labels of a workspace or the history of the page. **Page break** and **Page orientation** take effect in the PDF export and in print."),
+                        new HelpParagraph("Further add-ons include the content of another page, coming appointments, a schedule, the labels in use or the history of the page. Which records a list, a figure or a schedule shows is a WQL query, for example `Kind = \"issue\" and isOpen()`; the prompt completes it while you type. **Page break** and **Page orientation** take effect in the PDF export and in print."),
                         new HelpNotice("info", "Instruction texts", "An instruction text addresses the authors of a page. It is shown in the editor and left out of the reading view, which is how the template of these help pages names its version.")
                     )
                 ]
@@ -467,6 +467,7 @@ namespace KleeneStar.Help.WebSeed
                             "`Key = \"SD-12\"` finds one record by its key.",
                             "`hasLabel(\"urgent\")` finds the records with a label, `hasLabel(\"urgent\", \"vip\")` those with one of several.",
                             "`Summary ~ \"printer\" and not Summary ~ \"toner\"` combines conditions with `and`, `or`, `not` and brackets.",
+                            "`isOpen()` finds the records that are not finished yet, `isDone()` the finished ones, whatever the states of their class are called.",
                             "`within(\"HELP-7\")` selects a page and everything below it in the page tree.",
                             "`Assignee = currentUser()` finds the records assigned to you; `currentUser()` is your display name, so it also compares with a person field such as `Owner`.",
                             "`Team in currentGroups()` finds the records whose field names one of your groups; `currentGroups()` stands only after `in` or `not in`.",
