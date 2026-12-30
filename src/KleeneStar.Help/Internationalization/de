@@ -149,6 +149,7 @@ text.write_the_save_indicator_tells_you_when_c8411cf2=Schreiben Sie; die Speiche
 text.press_publish_the_text_becomes_the_new_v_1a42921f=Drücken Sie **Veröffentlichen**. Der Text wird zur neuen Version und im Verlauf festgehalten.
 text.build_richer_pages=Reichere Seiten bauen
 text.type_or_use_the_puzzle_button_to_insert_a39a51a7=Tippen Sie `{{` oder verwenden Sie die Puzzle-Schaltfläche, um ein Add-on einzufügen: einen Verweis auf ein Objekt, eine Live-Liste oder Kennzahl, die Unterseiten, ein Inhaltsverzeichnis, die neuesten Nachrichten oder einen Hinweiskasten. Ein Add-on zeigt bei jedem Öffnen der Seite aktuelle Daten.
+text.copy_the_link_of_a_record_in_the_browser_6b45ebee=Kopieren Sie im Browser den Link eines Datensatzes und fügen Sie ihn in den Text ein: Daraus wird ein Verweis mit Schlüssel, Titel und aktuellem Status, der den Anfang der Beschreibung zeigt, wenn Sie mit der Maus darauf zeigen. Auf markierten Text eingefügt, verlinkt er stattdessen den Text.
 text.instruction_texts=Anweisungstexte
 text.an_instruction_text_addresses_the_author_c54ea256=Ein Anweisungstext richtet sich an die Autoren einer Seite. Er wird im Editor gezeigt und in der Leseansicht weggelassen; so nennt die Vorlage dieser Hilfeseiten ihre Version.
 text.find_anything_with_search_and_wql=Alles finden mit Suche und WQL
@@ -162,6 +163,8 @@ text.summary_printer_and_not_summary_toner_co_7b217092=`Summary ~ "printer" and 
 text.within_help_7_selects_a_page_and_everyth_4d4c2188=`within("HELP-7")` wählt eine Seite und alles, was im Seitenbaum darunter liegt.
 text.approvalpending_finds_the_records_with_a_b13a4724=`approvalPending()` findet die Datensätze mit ausstehender Genehmigung, `approvalAwaitingMe()` die, die auf Ihre Entscheidung warten, und `approvalOverdue()` die mit überschrittener Frist; `approvalApproved()`, `approvalRejected()` und `approvalCancelled()` fragen, wie die letzte Genehmigung ausging.
 text.approvalpending_cab_asks_about_the_appro_2278a0ec=`approvalPending("CAB")` fragt nur nach den Genehmigungen einer Richtlinie.
+text.slabreached_finds_the_records_that_misse_8114b503=`slaBreached()` findet die Datensätze, die ein Service-Level verfehlt haben und noch offen sind, `slaAtRisk()` die, die es bald verfehlen, `slaPaused()` die, deren Uhr angehalten ist, und `slaMet()` die erledigten; `hasSla()` findet alle Datensätze mit einem Service-Level.
+text.slabreached_first_response_asks_about_on_125cb814=`slaBreached("First response")` fragt nur nach einer Vereinbarung oder einem ihrer Ziele.
 text.linkedto_chg_7_finds_the_records_linked_e7b38b81=`linkedTo("CHG-7")` findet die Datensätze, die mit einem Datensatz verknüpft sind; ein Verknüpfungstyp und eine Richtung grenzen ein: `linkedTo("CHG-7", "blocks", "incoming")` findet die Datensätze, die von CHG-7 blockiert werden, `outgoing` die, die CHG-7 blockieren.
 text.haslink_finds_the_records_with_a_link_no_56cbebb9=`hasLink()` findet die Datensätze mit einer Verknüpfung, `not hasLink()` die ohne.
 text.linkedwith_class_name_server_finds_the_r_0d0488bf=`linkedWith(Class.Name = "Server")` findet die Datensätze, die mit einem Datensatz verknüpft sind, auf den die Bedingung in den Klammern zutrifft.

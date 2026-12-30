@@ -149,6 +149,7 @@ text.write_the_save_indicator_tells_you_when_c8411cf2=Write; the save indicator 
 text.press_publish_the_text_becomes_the_new_v_1a42921f=Press **Publish**. The text becomes the new version and is recorded in the history.
 text.build_richer_pages=Build richer pages
 text.type_or_use_the_puzzle_button_to_insert_a39a51a7=Type `{{` or use the puzzle button to insert an add-on: a reference to an object, a live list or key figure, the child pages, a table of contents, the latest news or a notice box. An add-on shows current data every time the page is opened.
+text.copy_the_link_of_a_record_in_the_browser_6b45ebee=Copy the link of a record in the browser and paste it into the text: it becomes a reference with the key, the title and the current state, and shows the beginning of the description when you point at it. Pasted onto selected text, it links the text instead.
 text.instruction_texts=Instruction texts
 text.an_instruction_text_addresses_the_author_c54ea256=An instruction text addresses the authors of a page. It is shown in the editor and left out of the reading view, which is how the template of these help pages names its version.
 text.find_anything_with_search_and_wql=Find anything with search and WQL
@@ -162,6 +163,8 @@ text.summary_printer_and_not_summary_toner_co_7b217092=`Summary ~ "printer" and 
 text.within_help_7_selects_a_page_and_everyth_4d4c2188=`within("HELP-7")` selects a page and everything below it in the page tree.
 text.approvalpending_finds_the_records_with_a_b13a4724=`approvalPending()` finds the records with a pending approval, `approvalAwaitingMe()` those awaiting your decision and `approvalOverdue()` those past their deadline; `approvalApproved()`, `approvalRejected()` and `approvalCancelled()` ask how the latest approval ended.
 text.approvalpending_cab_asks_about_the_appro_2278a0ec=`approvalPending("CAB")` asks about the approvals under one policy only.
+text.slabreached_finds_the_records_that_misse_8114b503=`slaBreached()` finds the records that missed a service level and are still open, `slaAtRisk()` those about to miss one, `slaPaused()` those whose clock is stopped and `slaMet()` the finished ones; `hasSla()` finds every record with a service level.
+text.slabreached_first_response_asks_about_on_125cb814=`slaBreached("First response")` asks about one agreement or one of its targets only.
 text.linkedto_chg_7_finds_the_records_linked_e7b38b81=`linkedTo("CHG-7")` finds the records linked with a record; a link type and a direction narrow it: `linkedTo("CHG-7", "blocks", "incoming")` finds what CHG-7 blocks, `outgoing` what blocks it.
 text.haslink_finds_the_records_with_a_link_no_56cbebb9=`hasLink()` finds the records with a link, `not hasLink()` those without one.
 text.linkedwith_class_name_server_finds_the_r_0d0488bf=`linkedWith(Class.Name = "Server")` finds the records linked with any record the condition in the brackets holds for.

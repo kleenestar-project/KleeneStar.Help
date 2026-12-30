@@ -440,6 +440,7 @@ namespace KleeneStar.Help.WebSeed
                     (
                         "Build richer pages",
                         new HelpParagraph("Type `{{` or use the puzzle button to insert an add-on: a reference to an object, a live list or key figure, the child pages, a table of contents, the latest news or a notice box. An add-on shows current data every time the page is opened."),
+                        new HelpParagraph("Copy the link of a record in the browser and paste it into the text: it becomes a reference with the key, the title and the current state, and shows the beginning of the description when you point at it. Pasted onto selected text, it links the text instead."),
                         new HelpParagraph("Further add-ons include the content of another page, coming appointments, a schedule, the labels in use or the history of the page. Which records a list, a figure or a schedule shows is a WQL query, for example `Kind = \"issue\" and isOpen()`; the prompt completes it while you type. **Page break** and **Page orientation** take effect in the PDF export and in print."),
                         new HelpNotice("info", "Instruction texts", "An instruction text addresses the authors of a page. It is shown in the editor and left out of the reading view, which is how the template of these help pages names its version.")
                     )
@@ -473,6 +474,8 @@ namespace KleeneStar.Help.WebSeed
                             "`Team in currentGroups()` finds the records whose field names one of your groups; `currentGroups()` stands only after `in` or `not in`.",
                             "`approvalPending()` finds the records with a pending approval, `approvalAwaitingMe()` those awaiting your decision and `approvalOverdue()` those past their deadline; `approvalApproved()`, `approvalRejected()` and `approvalCancelled()` ask how the latest approval ended.",
                             "`approvalPending(\"CAB\")` asks about the approvals under one policy only.",
+                            "`slaBreached()` finds the records that missed a service level and are still open, `slaAtRisk()` those about to miss one, `slaPaused()` those whose clock is stopped and `slaMet()` the finished ones; `hasSla()` finds every record with a service level.",
+                            "`slaBreached(\"First response\")` asks about one agreement or one of its targets only.",
                             "`linkedTo(\"CHG-7\")` finds the records linked with a record; a link type and a direction narrow it: `linkedTo(\"CHG-7\", \"blocks\", \"incoming\")` finds what CHG-7 blocks, `outgoing` what blocks it.",
                             "`hasLink()` finds the records with a link, `not hasLink()` those without one.",
                             "`linkedWith(Class.Name = \"Server\")` finds the records linked with any record the condition in the brackets holds for.",
