@@ -440,6 +440,7 @@ namespace KleeneStar.Help.WebSeed
                     (
                         "Build richer pages",
                         new HelpParagraph("Type `{{` or use the puzzle button to insert an add-on: a reference to an object, a live list or key figure, the child pages, a table of contents, the latest news or a notice box. An add-on shows current data every time the page is opened."),
+                        new HelpParagraph("Further add-ons include the content of another page, show coming appointments, a schedule, the labels of a workspace or the history of the page. **Page break** and **Page orientation** take effect in the PDF export and in print."),
                         new HelpNotice("info", "Instruction texts", "An instruction text addresses the authors of a page. It is shown in the editor and left out of the reading view, which is how the template of these help pages names its version.")
                     )
                 ]
@@ -462,7 +463,9 @@ namespace KleeneStar.Help.WebSeed
                         new HelpPoints
                         (
                             "`Summary ~ \"login\"` finds records whose summary contains the word.",
+                            "`~ \"printer\"` finds records that contain a text anywhere: in the key, the summary, the description or a field. The best matches come first; `order by relevance` asks for that order.",
                             "`Key = \"SD-12\"` finds one record by its key.",
+                            "`hasLabel(\"urgent\")` finds the records with a label, `hasLabel(\"urgent\", \"vip\")` those with one of several.",
                             "`Summary ~ \"printer\" and not Summary ~ \"toner\"` combines conditions with `and`, `or`, `not` and brackets.",
                             "`within(\"HELP-7\")` selects a page and everything below it in the page tree.",
                             "`Assignee = currentUser()` finds the records assigned to you; `currentUser()` is your display name, so it also compares with a person field such as `Owner`.",
