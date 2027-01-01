@@ -208,6 +208,7 @@ text.the_security_level_narrows=The security level narrows
 text.a_classified_issue_is_visible_only_to_th_6a1cfe56=A classified issue is visible only to the members of the groups its level names. See [[HELP-15]].
 text.customers_in_the_portal=Customers in the portal
 text.a_customer_sees_in_the_portal_the_reques_ace3baea=A customer sees in the portal the requests they raised or take part in, and those of their organization that are not restricted. Internal notes never reach the portal.
+text.if_a_portal_has_a_knowledge_base_everybo_79558e62=If a portal has a knowledge base, everybody who sees the portal reads its published articles there, without a permission on the workspace they are written in.
 text.what_happens_when_a_deadline_passes=What happens when a deadline passes?
 text.the_service_level_clock_of_the_issue_sho_cc472089=The service level clock of the issue shows the breach. What follows is decided by the rules of the workspace; nothing is deleted or closed by the clock itself.
 text.the_clock=The clock

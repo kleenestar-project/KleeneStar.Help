@@ -208,6 +208,7 @@ text.the_security_level_narrows=Die Sicherheitsstufe schränkt ein
 text.a_classified_issue_is_visible_only_to_th_6a1cfe56=Ein eingestufter Vorgang ist nur für die Mitglieder der Gruppen sichtbar, die seine Stufe nennt. Siehe [[HELP-15]].
 text.customers_in_the_portal=Kunden im Portal
 text.a_customer_sees_in_the_portal_the_reques_ace3baea=Kunden sehen im Portal die Anfragen, die sie gestellt haben oder an denen sie beteiligt sind, und die nicht eingeschränkten Anfragen ihrer Organisation. Interne Notizen erreichen das Portal nie.
+text.if_a_portal_has_a_knowledge_base_everybo_79558e62=Hat ein Portal eine Wissensbasis, liest dort jeder, der das Portal sieht, ihre veröffentlichten Artikel, ohne Berechtigung für den Arbeitsbereich, in dem sie geschrieben werden.
 text.what_happens_when_a_deadline_passes=Was passiert, wenn eine Frist abläuft?
 text.the_service_level_clock_of_the_issue_sho_cc472089=Die Service-Level-Uhr des Vorgangs zeigt die Verletzung an. Was folgt, bestimmen die Regeln des Arbeitsbereichs; die Uhr selbst löscht oder schließt nichts.
 text.the_clock=Die Uhr

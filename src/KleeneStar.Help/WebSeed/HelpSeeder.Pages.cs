@@ -580,7 +580,8 @@ namespace KleeneStar.Help.WebSeed
                     new
                     (
                         "Customers in the portal",
-                        new HelpParagraph("A customer sees in the portal the requests they raised or take part in, and those of their organization that are not restricted. Internal notes never reach the portal.")
+                        new HelpParagraph("A customer sees in the portal the requests they raised or take part in, and those of their organization that are not restricted. Internal notes never reach the portal."),
+                        new HelpParagraph("If a portal has a knowledge base, everybody who sees the portal reads its published articles there, without a permission on the workspace they are written in.")
                     )
                 ]
             ),
