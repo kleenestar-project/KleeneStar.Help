@@ -380,7 +380,7 @@ namespace KleeneStar.Help.WebSeed
                     new
                     (
                         "Share a saved search",
-                        new HelpParagraph("A saved search nobody shared is private. Choose **Share** in the **…** menu beside the search, or the **Sharing** tab when you save a new one, and pick people and groups in two fields: **View** lets them run it, **Edit** lets them change it as well. Deleting it and changing whom it is shared with stay with you. Colleagues find it under **Shared with me** in the search menu.")
+                        new HelpParagraph("A saved search nobody shared is private. Choose **Share** in the **…** menu beside the search, or the **Sharing** tab when you save a new one, and pick people, groups and organizations in two fields: **View** lets them run it, **Edit** lets them change it as well. Deleting it and changing whom it is shared with stay with you. Colleagues find it under **Shared with me** in the search menu.")
                     )
                 ]
             ),
@@ -433,8 +433,15 @@ namespace KleeneStar.Help.WebSeed
                     ),
                     new
                     (
+                        "Share a document",
+                        new HelpParagraph("Choose **Share** in the **…** menu of a document, a blog entry or an issue and pick people, groups and organizations. They find it among their notifications, together with the comment you may add. **Notify by e-mail** also sends them the title, the comment and the link, and further addresses can be added. Sharing opens nothing: whoever may not read the page is asked to sign in or refused.")
+                    ),
+                    new
+                    (
                         "Build richer pages",
                         new HelpParagraph("Type `{{` or use the puzzle button to insert an add-on: a reference to an object, a live list or key figure, the child pages, a table of contents, the latest news or a notice box. An add-on shows current data every time the page is opened."),
+                        new HelpParagraph("Copy the link of a record in the browser and paste it into the text: it becomes a reference with the key, the title and the current state, and shows the beginning of the description when you point at it. Pasted onto selected text, it links the text instead."),
+                        new HelpParagraph("Further add-ons include the content of another page, coming appointments, a schedule, the labels in use or the history of the page. Which records a list, a figure or a schedule shows is a WQL query, for example `Kind = \"issue\" and isOpen()`; the prompt completes it while you type. **Page break** and **Page orientation** take effect in the PDF export and in print."),
                         new HelpNotice("info", "Instruction texts", "An instruction text addresses the authors of a page. It is shown in the editor and left out of the reading view, which is how the template of these help pages names its version.")
                     )
                 ]
@@ -457,9 +464,25 @@ namespace KleeneStar.Help.WebSeed
                         new HelpPoints
                         (
                             "`Summary ~ \"login\"` finds records whose summary contains the word.",
+                            "`~ \"printer\"` finds records that contain a text anywhere: in the key, the summary, the description or a field. The best matches come first; `order by relevance` asks for that order.",
                             "`Key = \"SD-12\"` finds one record by its key.",
+                            "`hasLabel(\"urgent\")` finds the records with a label, `hasLabel(\"urgent\", \"vip\")` those with one of several.",
                             "`Summary ~ \"printer\" and not Summary ~ \"toner\"` combines conditions with `and`, `or`, `not` and brackets.",
+                            "`isOpen()` finds the records that are not finished yet, `isDone()` the finished ones, whatever the states of their class are called.",
                             "`within(\"HELP-7\")` selects a page and everything below it in the page tree.",
+                            "`Assignee = currentUser()` finds the records assigned to you; `currentUser()` is your display name, so it also compares with a person field such as `Owner`.",
+                            "`Team in currentGroups()` finds the records whose field names one of your groups; `currentGroups()` stands only after `in` or `not in`.",
+                            "`approvalPending()` finds the records with a pending approval, `approvalAwaitingMe()` those awaiting your decision and `approvalOverdue()` those past their deadline; `approvalApproved()`, `approvalRejected()` and `approvalCancelled()` ask how the latest approval ended.",
+                            "`approvalPending(\"CAB\")` asks about the approvals under one policy only.",
+                            "`slaBreached()` finds the records that missed a service level and are still open, `slaAtRisk()` those about to miss one, `slaPaused()` those whose clock is stopped and `slaMet()` the finished ones; `hasSla()` finds every record with a service level.",
+                            "`slaBreached(\"First response\")` asks about one agreement or one of its targets only.",
+                            "`linkedTo(\"CHG-7\")` finds the records linked with a record; a link type and a direction narrow it: `linkedTo(\"CHG-7\", \"blocks\", \"incoming\")` finds what CHG-7 blocks, `outgoing` what blocks it.",
+                            "`hasLink()` finds the records with a link, `not hasLink()` those without one.",
+                            "`linkedWith(Class.Name = \"Server\")` finds the records linked with any record the condition in the brackets holds for.",
+                            "`linkedChain(\"CHG-7\", \"blocks\", \"incoming\")` follows the links from record to record and finds everything CHG-7 blocks directly or indirectly.",
+                            "`Assignee was \"Max Power\"` finds the records that are or once were assigned to a person; `was not` finds those that never were, `was in (\"High\", \"Critical\")` asks for one of several values.",
+                            "`State changed` finds the records whose state was changed after they were created.",
+                            "`after \"2026-01-01\"`, `before \"2026-01-01\"`, `during (\"2026-01-01\", \"2026-03-31\")` and `by currentUser()` stand behind `was` and `changed` and narrow them to a time or to the person who made the change.",
                             "`order by Summary desc take 10` sorts and limits the result."
                         )
                     ),
@@ -635,6 +658,73 @@ namespace KleeneStar.Help.WebSeed
                     (
                         "An issue that moved",
                         new HelpParagraph("An issue moved to another workspace gets a new key, and its old key keeps working: opening it leads to the issue under its new key.")
+                    )
+                ]
+            ),
+            new
+            (
+                Guid.Parse("5C0E7D1B-93A4-4F68-8E21-6B7D2C9F0A35"), 21, HelpPageRole.Topic, GuidesId, LabelHelp,
+                "Connect an AI client",
+                "ai-client",
+                "Create an access token in your profile, give it to your AI client together with the address of this installation, and ask your questions there.",
+                [
+                    new
+                    (
+                        "What it is for",
+                        new HelpParagraph("An AI client that speaks the Model Context Protocol (MCP) can search, read and summarize your records and, where your installation allows it, create and change them. It acts in your name and sees exactly what you see.")
+                    ),
+                    new
+                    (
+                        "Connect the client",
+                        new HelpSteps
+                        (
+                            "Open your **profile** and create an access token under **Access tokens**. Choose only the scopes the client needs.",
+                            "Copy the token at once; it is shown a single time.",
+                            "Enter the address `/kleenestar/kleenestar.mcp/api/1/mcp` of this installation in the client and hand over the token as the header `Authorization: Bearer`."
+                        )
+                    ),
+                    new
+                    (
+                        "What the client can never do",
+                        new HelpParagraph("Workspaces, classes, forms, workflows, automations, accounts and permissions can be read as far as you may see them, but not changed. Deleting, changing many records at once and deciding an approval take two steps: the client first receives a preview, and only a second call carries it out."),
+                        new HelpNotice("warning", "Your responsibility", "What the client changes counts as your change and is marked as made via MCP in the history. Read a preview before you agree, and revoke a token you no longer use.")
+                    )
+                ]
+            ),
+            new
+            (
+                Guid.Parse("5C0E7D1B-93A4-4F68-8E21-6B7D2C9F0A36"), 22, HelpPageRole.Topic, GuidesId, LabelHelp,
+                "Protect your sign-in with a second factor",
+                "second-factor",
+                "With a second factor your password alone signs nobody in: a code from an app on your phone is asked for as well.",
+                [
+                    new
+                    (
+                        "Set it up",
+                        new HelpSteps
+                        (
+                            "Install an authenticator app on your phone, unless it has one already. Any app that shows six-digit codes will do.",
+                            "Open your **profile**, choose **Security** and select **Set up**. Confirm with your password.",
+                            "Scan the code with the app and enter the six digits it shows.",
+                            "Save the ten recovery codes. They are shown a single time."
+                        ),
+                        new HelpNotice("info", "Accounts from another source", "If you sign in through a directory or an identity provider, the second factor is managed there and not in your profile.")
+                    ),
+                    new
+                    (
+                        "What changes",
+                        new HelpParagraph("After your password you enter the current code of the app. Each code works once and changes every 30 seconds. A new access token and changes to your second factor ask for a code as well.")
+                    ),
+                    new
+                    (
+                        "When your phone is lost",
+                        new HelpParagraph("Enter one of your recovery codes instead of the code; each works once. Then open **Security** in your profile and select **Change device**. Without phone and recovery codes ask an administrator, who can reset your second factor."),
+                        new HelpNotice("warning", "Keep the recovery codes apart", "Whoever has your password and a recovery code can sign in as you. Do not keep both in the same place, and create new codes when you have used most of them.")
+                    ),
+                    new
+                    (
+                        "When a code is refused",
+                        new HelpParagraph("Wait for the next code and check that your phone sets its clock automatically. After five wrong codes the check pauses for 15 minutes, and longer with every further round.")
                     )
                 ]
             )
